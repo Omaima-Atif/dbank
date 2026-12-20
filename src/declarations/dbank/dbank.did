@@ -1,0 +1,5 @@
+service : {
+  CheckBalance: () -> (float64) query;
+  Compound: () -> () oneway;
+  CutDown: (float64) -> () oneway;
+}
